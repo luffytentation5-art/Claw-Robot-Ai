@@ -1,0 +1,976 @@
+{
+  "robot": "KIRO",
+  "version": 1,
+  "observations": [
+    {
+      "time": "2026-12-27T17:31:27.086547+00:00",
+      "objects": [
+        {
+          "name": "bottle",
+          "track_id": 1,
+          "confidence": 0.95
+        }
+      ],
+      "description": "I can see 1 bottle."
+    },
+    {
+      "time": "2026-12-28T21:32:42.928822+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:32:46.426791+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.89
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:32:46.626483+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.891
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:32:46.825046+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.588
+        },
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.622
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:32:47.025667+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.949
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:32:47.419022+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.955
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:32:49.005700+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.952
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:32:51.402342+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:33:04.826518+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.925
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:33:06.053966+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.858
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:33:06.853504+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.955
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:33:07.658064+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 3,
+          "confidence": 0.436
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:33:07.856230+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:33:08.836083+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.928
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:33:09.860266+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.937
+        },
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.541
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:33:10.072033+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.744
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:33:10.327001+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:33:11.172300+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 5,
+          "confidence": 0.881
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:33:12.988035+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:33:18.197525+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:03.593082+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.852
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:04.650897+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.966
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:06.633071+00:00",
+      "objects": [
+        {
+          "name": "chair",
+          "track_id": 3,
+          "confidence": 0.41
+        },
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.962
+        }
+      ],
+      "description": "I can see 1 chair and 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:06.829807+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.955
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:07.413393+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:12.621682+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:16.224165+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.945
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:19.348931+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:30.551854+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:34.793865+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.428
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:34.990391+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:35.203274+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.875
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:35.447460+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:35.698657+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.956
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:36.305525+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 3,
+          "confidence": 0.867
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:36.705669+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.864
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:41.701286+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.487
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:41.899370+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:34:44.801343+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 5,
+          "confidence": 0.709
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:45.195329+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.959
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:45.392660+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.947
+        },
+        {
+          "name": "person",
+          "track_id": 7,
+          "confidence": 0.634
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:34:45.624125+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.922
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:46.411585+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 8,
+          "confidence": 0.954
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:49.806967+00:00",
+      "objects": [
+        {
+          "name": "chair",
+          "track_id": 9,
+          "confidence": 0.6
+        },
+        {
+          "name": "person",
+          "track_id": 8,
+          "confidence": 0.965
+        }
+      ],
+      "description": "I can see 1 chair and 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:50.001144+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 8,
+          "confidence": 0.88
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:50.195140+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 10,
+          "confidence": 0.929
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:50.390173+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 8,
+          "confidence": 0.788
+        },
+        {
+          "name": "person",
+          "track_id": 10,
+          "confidence": 0.413
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:34:50.587524+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 10,
+          "confidence": 0.866
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:50.992444+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 8,
+          "confidence": 0.779
+        },
+        {
+          "name": "person",
+          "track_id": 10,
+          "confidence": 0.451
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:34:51.188327+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 8,
+          "confidence": 0.675
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:52.207604+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 11,
+          "confidence": 0.935
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:52.404533+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 10,
+          "confidence": 0.906
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:53.182019+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 12,
+          "confidence": 0.929
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:55.339214+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 13,
+          "confidence": 0.957
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:34:57.908534+00:00",
+      "objects": [
+        {
+          "name": "bird",
+          "track_id": 14,
+          "confidence": 0.715
+        }
+      ],
+      "description": "I can see 1 bird."
+    },
+    {
+      "time": "2026-12-28T21:34:58.151086+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:03.194429+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:08.236908+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:13.424350+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:18.617835+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:23.658373+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:28.875440+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:33.885826+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:39.086763+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:43.961490+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 15,
+          "confidence": 0.867
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:35:44.422321+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:44.620895+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 16,
+          "confidence": 0.764
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:35:53.355084+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:58.403886+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:35:59.804533+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 1,
+          "confidence": 0.842
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:00.026565+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 2,
+          "confidence": 0.689
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:00.236293+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 3,
+          "confidence": 0.559
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:00.432798+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.863
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:00.679097+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 3,
+          "confidence": 0.448
+        },
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.913
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:36:00.922993+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.852
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:01.562681+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 3,
+          "confidence": 0.631
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:02.249410+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.695
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:02.447953+00:00",
+      "objects": [
+        {
+          "name": "donut",
+          "track_id": 5,
+          "confidence": 0.574
+        },
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.821
+        }
+      ],
+      "description": "I can see 1 donut and 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:02.644280+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.704
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:03.494582+00:00",
+      "objects": [
+        {
+          "name": "donut",
+          "track_id": 5,
+          "confidence": 0.786
+        },
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.466
+        }
+      ],
+      "description": "I can see 1 donut and 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:03.691142+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.439
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:03.885933+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:04.129309+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.867
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:04.371305+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.939
+        },
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.839
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:36:05.567028+00:00",
+      "objects": [
+        {
+          "name": "donut",
+          "track_id": 7,
+          "confidence": 0.407
+        },
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.935
+        },
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.437
+        }
+      ],
+      "description": "I can see 1 donut and 2 people."
+    },
+    {
+      "time": "2026-12-28T21:36:05.764678+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.953
+        },
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.885
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:36:10.939883+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.922
+        },
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.916
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:36:15.962965+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.853
+        },
+        {
+          "name": "person",
+          "track_id": 6,
+          "confidence": 0.915
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:36:16.766625+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 4,
+          "confidence": 0.795
+        },
+        {
+          "name": "person",
+          "track_id": 8,
+          "confidence": 0.852
+        }
+      ],
+      "description": "I can see 2 people."
+    },
+    {
+      "time": "2026-12-28T21:36:17.747802+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:17.944099+00:00",
+      "objects": [
+        {
+          "name": "person",
+          "track_id": 9,
+          "confidence": 0.415
+        }
+      ],
+      "description": "I can see 1 person."
+    },
+    {
+      "time": "2026-12-28T21:36:18.140778+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:23.330076+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:28.517880+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:33.676943+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:38.902013+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:43.912101+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    },
+    {
+      "time": "2026-12-28T21:36:49.089489+00:00",
+      "objects": [],
+      "description": "I cannot identify any objects right now."
+    }
+  ]
+}

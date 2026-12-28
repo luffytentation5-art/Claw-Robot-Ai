@@ -1,0 +1,337 @@
+[SYSTEM] KIRO 3.0 starting...
+[MEMORY] Loaded 68 memories
+[SOUND] KIRO sound system initialized
+[SYSTEM] Starting KIRO 3.0...
+[AI] Loading YOLO model...
+[SUCCESS] YOLO26 model loaded
+[DEVICE] CPUExecutionProvider
+[AI] Model ready
+[MEMORY] Memory ready
+[CAMERA] Starting OV5647...
+[0:12:11.525655339] [5109]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:12:11.532724688] [5117]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:12:11.539978753] [5117]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov5647.json
+[0:12:11.545937851] [5117]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov5647@36' for pipeline handler rpi/pisp
+[0:12:11.545984854] [5117]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov5647@36 to CFE device /dev/media3 and ISP device /dev/media1 using PiSP variant BCM2712_D0
+[0:12:11.548784825] [5109]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/SMPTE170M/Rec709/None/Full (1) 640x480-GBRG_PISP_COMP1/RAW
+[0:12:11.548942309] [5117]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov5647@36 - Selected sensor format: 640x480-SGBRG10_1X10/RAW - Selected CFE format: 640x480-PC1g/RAW
+[SUCCESS] Camera started
+
+================================================
+KIRO CONVERSATION READY
+Ask KIRO questions in this terminal.
+Type help for commands or exit to stop.
+================================================
+
+
+KIRO: Hello. I am KIRO. My vision, memory and conversation systems are online.
+
+[KIRO] Hello. I am KIRO. My vision, memory and conversation systems are online.
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+
+YOU: [AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 2 people.
+[AI] Objects: ['person', 'person']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[AI] Objects: ['person']
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[AI] Objects: ['person']
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 1 donut and 1 person.
+[AI] Objects: ['person', 'donut']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[AI] Objects: ['person']
+[AI] Objects: ['person']
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 1 donut and 1 person.
+[AI] Objects: ['donut', 'person']
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I can see 2 people.
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[MEMORY] Remembered: I can see 1 donut and 2 people.
+[AI] Objects: ['person', 'person', 'donut']
+[MEMORY] Remembered: I can see 2 people.
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[MEMORY] Remembered: I can see 2 people.
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+
+KIRO: I currently detect 2 persons. I can see 2 people.
+
+[KIRO] I currently detect 2 persons. I can see 2 people.
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[MEMORY] Remembered: I can see 2 people.
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[MEMORY] Remembered: I can see 2 people.
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+[AI] Objects: ['person', 'person']
+
+YOU: [AI] Objects: ['person', 'person']
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[MEMORY] Remembered: I can see 1 person.
+[AI] Objects: ['person']
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[MEMORY] Remembered: I cannot identify any objects right now.
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+[AI] Objects: []
+Traceback (most recent call last):
+  File "/home/ian/robot/live_vision.py", line 822, in <module>
+    root.mainloop()
+    ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 1602, in mainloop
+    self.tk.mainloop(n)
+    ~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 2066, in __call__
+    def __call__(self, *args):
+    
+KeyboardInterrupt

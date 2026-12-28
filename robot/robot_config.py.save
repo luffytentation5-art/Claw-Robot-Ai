@@ -1,0 +1,49 @@
+
+"""
+AI Ultimate 2.0
+Central hardware configuration.
+
+This file does not send commands to motors.
+"""
+
+ROBOT_NAME = "AI Ultimate 2.0"
+
+# Safety
+ACTUATORS_ENABLED = False
+DRY_RUN = True
+
+# MegaPi connection
+MEGAPI_PORT = "/dev/ttyUSB0"
+MEGAPI_BAUDRATE = 115200
+
+# Reported hardware mapping
+HARDWARE = {
+    "right_track": {
+        "type": "encoder_motor",
+        "port": 2,
+    },
+    "left_track": {
+        "type": "encoder_motor",
+        "port": 3,
+    },
+    "arm_vertical": {
+        "type": "encoder_motor",
+        "port": 4,
+    },
+    "claw": {
+        "type": "dc_or_stepper_unverified",
+        "port": 1,
+        "terminals": "first two pins",
+    },
+}
+
+# Peripherals
+CAMERA_ENABLED = True
+MICROPHONE_ENABLED = False
+SPEAKER_ENABLED = False
+
+# AI architecture
+AI_MODE = "hybrid"
+LOCAL_VISION_ENABLED = True
+CLOUD_AI_ENABLED = True
+

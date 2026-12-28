@@ -1,0 +1,41 @@
+
+import serial
+import time
+
+PORT = "/dev/ttyUSB0"
+BAUD_RATE = 115200
+
+def main():
+    print("=" * 40)
+    print("       AI ULTIMATE 2.0")
+    print("       CONNECTION TEST")
+    print("=" * 40)
+
+    try:
+        print(f"\nConnecting to {PORT}...")
+
+        robot = serial.Serial(
+            port=PORT,
+            baudrate=BAUD_RATE,
+            timeout=2
+        )
+
+        time.sleep(2)
+
+        print("\n[CONNECTED]")
+        print("USB serial connection opened.")
+        print("MegaPi is detected by the Raspberry Pi.")
+
+        print("\nNo motor or claw commands were sent.")
+
+        robot.close()
+        print("\n[DISCONNECTED]")
+        print("Connection test completed.")
+
+    except serial.SerialException as error:
+        print("\n[CONNECTION ERROR]")
+        print(error)
+
+if __name__ == "__main__":
+    main()
+

@@ -1,0 +1,245 @@
+
+"""
+AI Ultimate 2.0
+Live Vision
+Camera + YOLO26 + Tkinter
+
+Camera requests are copied and released before inference.
+No motor commands are used.
+"""
+
+import time
+import threading
+import queue
+import tkinter as tk
+
+from PIL import Image, ImageTk
+from picamera2 import Picamera2
+
+from vision import load_model, detect, annotate_image
+
+
+    def __init__(self, root):
+        self.root = root
+        self.root.title("AI Ultimate 2.0 - Live Vision")
+        self.root.geometry("850x650")
+        self.root.configure(bg="#151515")
+
+        self.running = threading.Event()
+        self.running.set()
+
+        self.frames = queue.Queue(maxsize=1)
+        self.worker_done = threading.Event()
+
+        self.worker_error = None
+        self.photo = None
+        self.closed = False
+
+        tk.Label(
+            root,
+            text="AI ULTIMATE 2.0",
+            font=("Arial", 22, "bold"),
+            fg="#00ff88",
+            bg="#151515"
+        ).pack(pady=12)
+
+        self.video = tk.Label(
+            root,
+            bg="black",
+            fg="white",
+            text="Starting vision...",
+            font=("Arial", 14)
+        )
+        self.video.pack(padx=15, pady=10)
+
+        self.status = tk.Label(
+            root,
+            text="Initializing...",
+            fg="#00ff88",
+            bg="#151515",
+            font=("Arial", 12)
+        )
+        self.status.pack(pady=8)
+
+        self.stop_button = tk.Button(
+            root,
+            text="STOP VISION",
+            command=self.close,
+            bg="#b22222",
+            fg="white",
+            font=("Arial", 12, "bold"),
+            padx=20,
+            pady=8
+        )
+        self.stop_button.pack(pady=12)
+
+        self.root.protocol("WM_DELETE_WINDOW", self.close)
+
+        self.worker = threading.Thread(
+            target=self.ai_worker,
+            daemon=True
+        )
+
+        self.worker.start()
+
+        self.root.after(GUI_UPDATE_MS, self.update_display)
+
+    def ai_worker(self):
+
+        camera = None
+
+        try:
+            print("[AI] Loading YOLO26...")
+            model = load_model()
+
+            print("[CAMERA] Starting OV5647...")
+
+            camera = Picamera2()
+
+            camera.configure(
+                camera.create_video_configuration(
+                    main={
+                        "size": (CAMERA_WIDTH, CAMERA_HEIGHT)
+                    }
+                )
+            )
+
+            camera.start()
+            time.sleep(2)
+
+            print("[SUCCESS] Live vision started")
+
+            while self.running.is_set():
+
+                start = time.perf_counter()
+
+                request = camera.capture_request()
+
+                try:
+                    frame = request.make_array("main").copy()
+                finally:
+                    request.release()
+
+                image = Image.fromarray(frame).convert("RGB")
+                del frame
+
+                detections = detect(model, image)
+                annotated = annotate_image(image, detections)
+
+                elapsed = time.perf_counter() - start
+
+                result = (
+                    annotated,
+                    len(detections),
+                    elapsed
+                )
+
+                try:
+                    self.frames.put_nowait(result)
+
+                except queue.Full:
+                    try:
+                        self.frames.get_nowait()
+                    except queue.Empty:
+                        pass
+
+                    try:
+                        self.frames.put_nowait(result)
+                    except queue.Full:
+                        pass
+
+                del image
+                del annotated
+
+        except Exception as error:
+            self.worker_error = repr(error)
+            print("[ERROR]", self.worker_error)
+
+        finally:
+            if camera is not None:
+                try:
+                    camera.stop()
+                    camera.close()
+                    print("[CAMERA] Closed safely")
+                except Exception as error:
+                    print("[CAMERA ERROR]", repr(error))
+
+            self.worker_done.set()
+            print("[AI] Worker stopped")
+
+    def update_display(self):
+
+        if self.closed:
+            return
+
+        try:
+            result = None
+
+            while True:
+                result = self.frames.get_nowait()
+
+        except queue.Empty:
+            pass
+
+        if result is not None:
+            image, count, elapsed = result
+
+            self.photo = ImageTk.PhotoImage(image)
+
+            self.video.configure(
+                image=self.photo,
+                text=""
+            )
+
+            self.status.configure(
+                text=(
+                    f"Objects: {count} | "
+                    f"Processing: {elapsed * 1000:.0f} ms"
+                ),
+                fg="#00ff88"
+            )
+
+        if self.worker_error:
+            self.status.configure(
+                text=f"ERROR: {self.worker_error}",
+                fg="#ff5555"
+            )
+
+        elif self.worker_done.is_set():
+            self.status.configure(
+                text="Vision stopped",
+                fg="#ffaa00"
+            )
+
+        if not self.worker_done.is_set():
+            self.root.after(
+                GUI_UPDATE_MS,
+                self.update_display
+            )
+
+    def close(self):
+
+        if self.closed:
+            return
+
+        print("[SYSTEM] Stopping vision...")
+
+        self.running.clear()
+        self.stop_button.configure(state="disabled")
+
+        self.wait_for_worker()
+
+    def wait_for_worker(self):
+
+        if self.worker.is_alive():
+            self.root.after(100, self.wait_for_worker)
+        else:
+            self.closed = True
+            print("[SYSTEM] Vision closed")
+            self.root.destroy()
+
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = LiveVision(root)
+    root.mainloop()
